@@ -1,0 +1,31 @@
+# Python依赖库
+openai>=1.0.0
+python-dotenv>=1.0.0
+openai-whisper
+flask>=2.0.0
+flask-cors>=4.0.0
+#paddleocr>=2.7.0
+opencv-python>=4.8.0
+srt>=3.5.3
+#fish-audio-sdk>=0.1.0
+torchcodec>=0.2.0
+#paddleocr
+#paddlepaddle
+pymysql
+
+#cv2
+
+# 系统依赖（需要单独安装）
+# ffmpeg - 用于音频视频处理 (必需依赖)
+
+# macOS安装命令：
+# brew install ffmpeg
+# Ubuntu/Debian安装命令：
+# apt-get update && apt-get install -y ffmpeg
+
+# demucs - 用于音频分离
+# 安装命令：
+# pip install demucs
+
+#fish-audio用于音色克隆
+#pip install fish-audio-sdk
